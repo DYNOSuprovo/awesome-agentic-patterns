@@ -153,6 +153,7 @@ The **Model Context Protocol (MCP)** standardizes how AI agents interface with e
 | **`mcp-server-docker`** | DevOps | Inspect containers, container logs, and compose setups | `uvx mcp-server-docker` |
 | **`mcp-server-sentry`** | Observability | Query crash reports, issue traces, and exception spikes | `uvx mcp-server-sentry` |
 | **`mcp-server-slack`** | Messaging | Query channels, post status updates, triage pings | `npx -y @modelcontextprotocol/server-slack` |
+| [**`health-vietnam-mcp`**](https://github.com/healthvietnam/healthvietnam.com) | Health & Reference | Read-only 8-language medical search, 2-level knowledge graph, 5 `SKILL.md` skills, and 37 stateless clinical calculators; queries go to `healthvietnam.com` without auth or PII storage (informational only). | `npx -y mcp-remote https://healthvietnam.com/mcp` ([MCP setup](https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp)) |
 
 ---
 
